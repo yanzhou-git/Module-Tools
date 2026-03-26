@@ -35,7 +35,7 @@ How many bits would you need in order to store the numbers between 0 and 1000 in
 Answer:10 bits
 
 How can you test if a binary number is a power of two (e.g. 1, 2, 4, 8, 16, ...)?
-Answer:
+Answer:A number is a power of two if it has exactly one 1-bit in binary, e.g., n & (n-1) == 0 for positive integers.
 
 Convert the decimal number 14 to hex.
 Answer:E
@@ -56,7 +56,7 @@ If reading the byte 0x21 as an ASCII character, what character would it mean?
 Answer:!
 
 If reading the byte 0x21 as a greyscale colour, as described in "Approaches for Representing Colors and Images", what colour would it mean?
-Answer:dark grey
+Answer:very dark gray (intensity 33/255)
 
 If reading the bytes 0xAA00FF as an RGB colour, as described in "Approaches for Representing Colors and Images", what colour would it mean?
 Answer:purple
